@@ -1,0 +1,10 @@
+[project]
+name = "stress-burnout-backend"
+version = "0.1.0"
+description = "Privacy-first behavioral telemetry and Pure ML stress/burnout predictor backend"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-ra -q"

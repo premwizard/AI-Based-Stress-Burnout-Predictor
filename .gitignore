@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Local data, models, and telemetry (privacy: never commit user data)
+data/
+*.db
+*.db-shm
+*.db-wal
+*.parquet
+*.joblib
+*.pt
+*.onnx
+*.log
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+.env
+.env.local
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
